@@ -1,15 +1,15 @@
 # jhpetclinic
 
-**Comment garder une application Java à jour sans la réécrire ?** Ce dépôt prend Petclinic, l'application de démonstration de Spring, et la fait évoluer version après version : elle est passée de Spring Boot 3.4 à 4.2 et de JHipster 8.8 à 9.5.
+**How do you keep a Java application up to date without rewriting it?** This repository takes Petclinic, the Spring demo application, and moves it forward one version at a time: from Spring Boot 3.4 to 4.2, and from JHipster 8.8 to 9.5.
 
-![Liste des animaux dans l'application](documentation/images/petclinic.png)
+![List of pets in the application](documentation/images/petclinic.png)
 
-- **Architecture :** un monolithe Spring Boot (Java 21) et Angular, avec PostgreSQL en production. Un seul livrable à déployer et une seule base à administrer.
-- **Modèle :** le domaine est décrit dans [`jhipetclinic.jdl`](jhipetclinic.jdl), et JHipster en génère le CRUD, de la base jusqu'à l'écran.
-- **Ce que j'ai fait :** la modélisation, le jeu de données, l'audit des modifications avec JaVers et les montées de version, visibles étape par étape dans [l'historique](https://github.com/vmartowicz/vmz-jhipster-petclinic/commits/main).
-- **Le même domaine, autrement :** en [microservices](https://github.com/vmartowicz/vmz-jhipster-petclinic-microservices) et en [architecture hexagonale avec Seed4J](https://github.com/vmartowicz/vmz-seed4j-petclinic).
+- **Architecture:** a Spring Boot (Java 21) and Angular monolith, with PostgreSQL in production. There is one artifact to deploy and one database to run.
+- **Model:** the domain is described in [`jhipetclinic.jdl`](jhipetclinic.jdl), and JHipster generates the CRUD from it, from the database to the screen.
+- **What I did:** the modelling, the dataset, the audit of changes with JaVers and the version upgrades, which you can follow step by step in [the history](https://github.com/vmartowicz/vmz-jhipster-petclinic/commits/main).
+- **Same domain, other architectures:** [microservices](https://github.com/vmartowicz/vmz-jhipster-petclinic-microservices) and [hexagonal architecture with Seed4J](https://github.com/vmartowicz/vmz-seed4j-petclinic).
 
-Je suis Vincent Martowicz, développeur et architecte Java freelance à Bordeaux. [Mon site](https://www.vincent-martowicz.fr/) · [Malt](https://www.malt.fr/profile/vmartowicz) · [LinkedIn](https://www.linkedin.com/in/vincentmartowicz/)
+I am Vincent Martowicz, a freelance Java developer and architect based in Bordeaux, France. [Website](https://www.vincent-martowicz.fr/) · [Malt](https://www.malt.fr/profile/vmartowicz) · [LinkedIn](https://www.linkedin.com/in/vincentmartowicz/)
 
 ---
 
