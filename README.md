@@ -1,5 +1,18 @@
 # jhpetclinic
 
+**Comment garder une application Java à jour sans la réécrire ?** Ce dépôt prend Petclinic, l'application de démonstration de Spring, et la fait évoluer version après version : elle est passée de Spring Boot 3.4 à 4.2 et de JHipster 8.8 à 9.5.
+
+![Liste des animaux dans l'application](documentation/images/petclinic.png)
+
+- **Architecture :** un monolithe Spring Boot (Java 21) et Angular, avec PostgreSQL en production. Un seul livrable à déployer et une seule base à administrer.
+- **Modèle :** le domaine est décrit dans [`jhipetclinic.jdl`](jhipetclinic.jdl), et JHipster en génère le CRUD, de la base jusqu'à l'écran.
+- **Ce que j'ai fait :** la modélisation, le jeu de données, l'audit des modifications avec JaVers et les montées de version, visibles étape par étape dans [l'historique](https://github.com/vmartowicz/vmz-jhipster-petclinic/commits/main).
+- **Le même domaine, autrement :** en [microservices](https://github.com/vmartowicz/vmz-jhipster-petclinic-microservices) et en [architecture hexagonale avec Seed4J](https://github.com/vmartowicz/vmz-seed4j-petclinic).
+
+Je suis Vincent Martowicz, développeur et architecte Java freelance à Bordeaux. [Mon site](https://www.vincent-martowicz.fr/) · [Malt](https://www.malt.fr/profile/vmartowicz) · [LinkedIn](https://www.linkedin.com/in/vincentmartowicz/)
+
+---
+
 This application was generated using JHipster 9.5.0, you can find documentation and help at [https://www.jhipster.tech/documentation-archive/v9.5.0](https://www.jhipster.tech/documentation-archive/v9.5.0).
 
 This application is configured for Service Discovery and Configuration with the JHipster-Registry. On launch, it will refuse to start if it is not able to connect to the JHipster-Registry at [http://localhost:8761](http://localhost:8761). For more information, read our documentation on [JHipster Registry](https://www.jhipster.tech/documentation-archive/v9.5.0/jhipster-registry/).
