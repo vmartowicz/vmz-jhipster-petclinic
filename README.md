@@ -1,18 +1,5 @@
 # jhpetclinic
 
-**How do you keep a Java application up to date without rewriting it?** This repository takes Petclinic, the Spring demo application, and moves it forward one version at a time: from Spring Boot 3.4 to 4.2, and from JHipster 8.8 to 9.5.
-
-![List of pets in the application](documentation/images/petclinic.png)
-
-- **Architecture:** a Spring Boot (Java 21) and Angular monolith, with PostgreSQL in production. There is one artifact to deploy and one database to run.
-- **Model:** the domain is described in [`jhipetclinic.jdl`](jhipetclinic.jdl), and JHipster generates the CRUD from it, from the database to the screen.
-- **What I did:** the modelling, the dataset, the audit of changes with JaVers and the version upgrades, which you can follow step by step in [the history](https://github.com/vmartowicz/vmz-jhipster-petclinic/commits/main).
-- **Same domain, other architectures:** [microservices](https://github.com/vmartowicz/vmz-jhipster-petclinic-microservices) and [hexagonal architecture with Seed4J](https://github.com/vmartowicz/vmz-seed4j-petclinic).
-
-I am Vincent Martowicz, a freelance Java developer and architect based in Bordeaux, France. [Website](https://www.vincent-martowicz.fr/) · [Malt](https://www.malt.fr/profile/vmartowicz) · [LinkedIn](https://www.linkedin.com/in/vincentmartowicz/)
-
----
-
 This application was generated using JHipster 9.5.0, you can find documentation and help at [https://www.jhipster.tech/documentation-archive/v9.5.0](https://www.jhipster.tech/documentation-archive/v9.5.0).
 
 This application is configured for Service Discovery and Configuration with the JHipster-Registry. On launch, it will refuse to start if it is not able to connect to the JHipster-Registry at [http://localhost:8761](http://localhost:8761). For more information, read our documentation on [JHipster Registry](https://www.jhipster.tech/documentation-archive/v9.5.0/jhipster-registry/).
