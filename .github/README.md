@@ -1,10 +1,10 @@
 # Petclinic: JHipster monolith
 
-**How do you keep a Java application up to date without rewriting it?** This repository takes Petclinic, the Spring demo application, and moves it forward one version at a time: from Spring Boot 3.4 to 4.2, and from JHipster 8.8 to 9.5.
+**How do you keep a Java application up to date without rewriting it?** This repository takes Petclinic, the Spring demo application, and keeps it current through successive Spring Boot and JHipster upgrades, major versions included.
 
 ![List of pets in the application](images/petclinic.png)
 
-- **Architecture:** a Spring Boot (Java 21) and Angular monolith, with PostgreSQL in production. There is one artifact to deploy and one database to run.
+- **Architecture:** a Spring Boot and Angular monolith, with PostgreSQL in production. There is one artifact to deploy and one database to run.
 - **Model:** the domain is described in [`jhipetclinic.jdl`](../jhipetclinic.jdl), and JHipster generates the CRUD from it, from the database to the screen.
 - **What I did:** the modelling, the dataset, the audit of changes with JaVers and the version upgrades, which you can follow step by step in [the history](https://github.com/vmartowicz/vmz-jhipster-petclinic/commits/main).
 - **Same domain, other architectures:** [microservices](https://github.com/vmartowicz/vmz-jhipster-petclinic-microservices) and [hexagonal architecture with Seed4J](https://github.com/vmartowicz/vmz-seed4j-petclinic).
